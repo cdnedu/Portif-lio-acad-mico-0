@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <title>Contato - Carlos Eduardo Lima</title>
+  <link rel="stylesheet" href="estilo.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <!-- Cabeçalho -->
+  <header class="topo">
+    <h1>Portfólio de Carlos Eduardo Lima</h1>
+    <nav>
+      <ul class="menu">
+        <li><a href="index.html">Início</a></li>
+        <li><a href="sobre.html">Sobre mim</a></li>
+        <li><a href="formacao.html">Formação</a></li>
+        <li><a href="projetos.html">Portfólio</a></li>
+        <li><a href="contato.html" aria-current="page">Contato</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- Conteúdo principal -->
+  <main>
+    <h2>Contato</h2>
+    <!-- Formulário de contato -->
+    <form id="form-contato" class="form" novalidate>
+      <label for="nome">Nome:</label>
+      <input type="text" id="nome" name="nome" required> <!-- Campo nome -->
+
+      <label for="email">E-mail:</label>
+      <input type="email" id="email" name="email" required placeholder="eduardomatos.13@hotmail.com"> <!-- Campo email -->
+
+      <label for="mensagem">Mensagem:</label>
+      <textarea id="mensagem" name="mensagem" required></textarea> <!-- Campo mensagem -->
+
+      <!-- Botões -->
+      <button type="submit">Enviar</button>
+      <button type="reset">Limpar</button>
+
+      <!-- Feedback da validação -->
+      <p id="feedback" class="feedback" hidden></p>
+    </form>
+  </main>
+
+  <!-- Rodapé -->
+  <footer class="rodape">
+    <small>GitHub: <a href="https://github.com/cdnedu" target="_blank">/cdnedu</a></small>
+  </footer>
+</body>
+</html>

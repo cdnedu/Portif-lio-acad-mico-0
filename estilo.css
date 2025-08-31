@@ -1,0 +1,47 @@
+/* Estilos principais do site */
+
+/* Estrutura geral */
+body {margin:0; font-family:Arial,sans-serif; background:#f7f7f7; color:#333;}
+h1,h2 {color:#004080;} /* Títulos azuis */
+a {color:#0066cc; text-decoration:none;} /* Links */
+a:hover {text-decoration:underline;} /* Hover */
+
+/* Cabeçalho */
+.topo {background:#e0e0e0; padding:10px; position:sticky; top:0;}
+.menu {list-style:none; display:flex; gap:10px; padding:0; margin:0;}
+.menu a {padding:6px 10px; border-radius:5px;}
+.menu a[aria-current="page"] {background:#004080; color:#fff;} /* Página atual */
+
+/* Conteúdo */
+main {padding:20px; background:#fff; margin:10px; border-radius:8px;}
+footer {text-align:center; padding:10px; font-size:0.9em; color:#555;}
+
+/* Formulário */
+form {display:flex; flex-direction:column; gap:10px; max-width:400px;}
+input,textarea {padding:8px; border:1px solid #ccc; border-radius:5px;}
+button {padding:8px; border:none; border-radius:5px; background:#004080; color:#fff; cursor:pointer;}
+button:hover {background:#0066cc;}
+.feedback {margin-top:10px; font-weight:bold;}
+
+/* Rodapé fixo sempre no final da janela */
+.rodape {
+  position: fixed;
+  bottom: 0;
+  left: 0;
+  width: 100%;
+  background: #e0e0e0;
+  text-align: center;
+  padding: 10px;
+  font-size: 0.9em;
+  color: #555;
+}
+
+/* Estilo para a foto de perfil */
+.foto-perfil {
+  width: 350px;        /* Largura da imagem */
+  height: auto;        /* Mantém proporção */
+  border-radius: 50%;  /* Deixa redonda */
+  display: block;      /* Centraliza */
+  margin: 10px auto;   /* Espaçamento */
+  border: 3px solid #004080; /* Borda azul */
+}
